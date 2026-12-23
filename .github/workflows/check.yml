@@ -67,6 +67,7 @@ jobs:
           CHECK_RETRIES: '1'
           EDGE_PER_NODE: '3'
           MIN_SUCCESS_RATIO: '0'
+          EDGE_HOSTS: "www.speedtest.net:8443,envato.com:8443,s.bookcdn.com:8443,videodelivery.net:443,grass.io:8443,dev.graco.com:443,cfplus.255520.xyz:8443,mfa.gov.ua:443,hlevakha.gov.ua:8443,fictiv.com:443,flightradar24.com:443,networksolutions.com:443,ping.pe:443,unpkg.com:443,www.akasantech.com:443,garuda-indonesia.com:8443,zen-browser.app:8443,cf.468123.xyz:443,clickhouse.com:443,www.trumpgolf.com:443,codexradar.com:8443,informahealthcare.com:8443,www.hypixel.net:8443,gitlab.com:443,serviceshub.samsclub.com:443,www.whatismyip.com:443,hitcon.org:8443,www.whoer.net:8443,mokeedev.com:443,hostinger.com:443"
         run: python vpngate.py
 
       - name: Ensure GitHub Pages is enabled
